@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-yaml
+  labels:
+    name: nginx-yaml
+    image: nginx
+    version: 1.29.5
+    another: label
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.29.5
+    ports:
+    - containerPort: 80
